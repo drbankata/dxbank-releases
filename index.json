@@ -1,6 +1,6 @@
 {
   "product": "dxbank",
-  "published": "2026-11-22",
+  "published": "2026-11-30",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "43a213852e29f59ef2b31fda9e208faf6760058e50a957d678aa78165a42e674",
-      "size": 10018406,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "185d185c5ff09004c9b1794c4b696b4dfaae8af7e7cb054d235b9627743d8f07",
+      "size": 10117799,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "62735aaf6bf069fbb41380bb63e526d33c21924d1a4b7fc92f4fbbaf817aaf27",
-      "size": 9997889,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "946f69665297f8409e0e863ff874e6cf2695fe596f24d8060fb97b4e32aee5e1",
+      "size": 10046272,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "3e320e1f1b4d73218a7f83a23c3068a87bf265e071732cc7c2934d8f9d500b94",
-      "size": 9977104,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "d94cd63d15c05b1d774920fba91fdf229e3f94235182bec545320f91f32f96c8",
+      "size": 10043061,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "53ad0cf84e08ab8a02ef8d8bfff0a47c48dddbfd805d68a27f70243c75e4f1f8",
-      "size": 9929944,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "fbb440478025434592cc35647e0dec06036ec92211ef1b6228a1fb16760aeb20",
+      "size": 9990749,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "048ccb39f5f16d632a6dd4a02f6554b04cc727c04a1c634c2d5d1ffe7ded4f8f",
-      "size": 9954567,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "d73a31d8ce62dab58de74c939ba1c3c260fc2b1e546dd52c5aacd598df12b64a",
+      "size": 10012767,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "a33783463e0bf3e3fa679a3a2f209463c35b8c3a3e5b6072cd27ad8c35bc77c1",
-      "size": 9903133,
-      "built": "2026-11-22",
-      "notes": "Every document out from any computer: Download on other computers, PDF and WhatsApp for receipts, prelims, attachments and Word files, the doctor's own PDF; quality files PDF/JPG/PNG only."
+      "sha256": "f9d9c6ca16e78a5b055a342df634b3111bc01b4cc7ae2f5124d920e77d39e629",
+      "size": 9990365,
+      "built": "2026-11-30",
+      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
     }
   ]
 }
