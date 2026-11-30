@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "185d185c5ff09004c9b1794c4b696b4dfaae8af7e7cb054d235b9627743d8f07",
-      "size": 10117799,
+      "sha256": "311e73cf7c3c4fc484e373a74b8327f8326a9fa284168d34dce004389f3cea44",
+      "size": 10218455,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "946f69665297f8409e0e863ff874e6cf2695fe596f24d8060fb97b4e32aee5e1",
-      "size": 10046272,
+      "sha256": "bec6981a2fc1fea2d2638d272578910b0205c39a5e41bd278aaeef1f4292da7d",
+      "size": 10162349,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "d94cd63d15c05b1d774920fba91fdf229e3f94235182bec545320f91f32f96c8",
-      "size": 10043061,
+      "sha256": "a34dd36e9befe1bbeaa3e965f70e2e1fb2f6aa60a6c8ba5e5c04b0eb4331e0b2",
+      "size": 10160016,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "fbb440478025434592cc35647e0dec06036ec92211ef1b6228a1fb16760aeb20",
-      "size": 9990749,
+      "sha256": "94f1bf81ccdf6f8a0f61d07e8a1a5ce96809de42fee49dc05f47b96266f0d84e",
+      "size": 10111668,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "d73a31d8ce62dab58de74c939ba1c3c260fc2b1e546dd52c5aacd598df12b64a",
-      "size": 10012767,
+      "sha256": "12f12ae9b8e6da56b1ed82380a0e6e55382462b82873af9549c78d99e1f0646c",
+      "size": 10140129,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "f9d9c6ca16e78a5b055a342df634b3111bc01b4cc7ae2f5124d920e77d39e629",
-      "size": 9990365,
+      "sha256": "bee0fc8191ebea538f48ceafffa09d73dccb119f2cf7d1957ba5eb0dfe80385c",
+      "size": 10095654,
       "built": "2026-11-30",
-      "notes": "Re-issue of 1.0.0 with free editing: entries may carry the date and time the work was done, any entry can be corrected or removed, and the administrator sees the history."
+      "notes": "Dictation: speak instead of typing, with prepaid minutes; Dictate form fills the results of a department at once."
     }
   ]
 }
