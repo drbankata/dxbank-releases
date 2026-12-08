@@ -1,6 +1,6 @@
 {
   "product": "dxbank",
-  "published": "2026-11-30",
+  "published": "2026-12-09",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "40e95e7be26cef0173f8432bf3845bcd8d8438b7661d5e515b057b94c1caea5d",
-      "size": 10223568,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "e7d49b94d8873094dbaed57e555b3ed5e16beb0c5f613f032869ff02ad658f08",
+      "size": 10378529,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "7a68f979695ba833276ea1453cd27366e131936d6010a54bd762a6fb587f7dee",
-      "size": 10179035,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "0207dd4f1c803c7f921c4e77be8d584a7e390969d559eb3e9cae651fb80dc1c9",
+      "size": 10335618,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "eef8522ed483ef4408806fb46cd7ca924acbb74b81c7784122f30d360ae3c39f",
-      "size": 10177007,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "4c4b55d41fac57271e8b6619cb8eca22d616b68fe7e82f11daccfe814d9aad3f",
+      "size": 10342716,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "b999402894f8d7b2cdc3a90aa987092e17a42a41b265a34436472486c2291d48",
-      "size": 10111335,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "8b1498616d100169a660d0ed7bac7ecdec1f83827c02ae9c27945ed324b52b06",
+      "size": 10292546,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "43950b8c3f8c3f8dfb42a621f08ada2de7e59fd2834feedc1e13f53901006555",
-      "size": 10142286,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "59d733555486ae92b526d87e753c70daaefdb6bf2a57888e62b133759cbfb9cd",
+      "size": 10282171,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "80f5e8350fb884fa2f9a0c064e03bc614822efca42e0f084b7655f5b6e426810",
-      "size": 10096384,
-      "built": "2026-11-30",
-      "notes": "Fixes the update on a lab that had sent Word files back: such a lab could not start after installing an earlier 1.0.0 of 2026-11-30. Its data was never touched; it now updates at its next start."
+      "sha256": "4820ae1a2db1eed17c118027eb7ba1f00e99efd51dd3ed5ddd8f2c33d95270e2",
+      "size": 10259341,
+      "built": "2026-12-09",
+      "notes": "Analyser interface 2: machines on the lab network, two-way orders, the Tosoh G8 profile and a check against the machine printouts. Also fixes from testing: work areas now limit reading, child reference ranges, merging a duplicate patient, and safer server installation."
     }
   ]
 }
