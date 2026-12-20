@@ -1,6 +1,6 @@
 {
   "product": "dxbank",
-  "published": "2026-12-15",
+  "published": "2026-12-20",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "4aa3541aa98ad3dacaf7fd1fa28e3fa707e15e2b8e46bf64a8ae2e445a8747c5",
-      "size": 10411299,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "a938708a4e2466f62101163d57b2ad158214c7e4320481119d1e042fe3d23d12",
+      "size": 10400075,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "0648f880177c8498a9034b44901202fe5d5c6801bfda30f299f106d3ee1d0a47",
-      "size": 10362123,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "6d7283d6190778061ba1380256ed377607f4b46c54e991f6119d50ba291a4f16",
+      "size": 10360606,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "bc5f7a19c2d2def8f9fd0822948ad4cf92622d7291979e62115654545eeedece",
-      "size": 10363026,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "39397f748a16dce096ea5865593f014fbf511e26188e6aa1be93fede7b77d7aa",
+      "size": 10388034,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "d475c39390175e3e7d7ac0b12b85ab9378d5dde931618ebf3eae4e2f5f5215e0",
-      "size": 10331948,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "9d049e60eb425ae4dcc80b34defd5b83ea79395b0e1a299d28e50bd1fa541d83",
+      "size": 10361451,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "c710dda94f473a5b1dcfa59ce0ecfaac766a1fdd3043f9849437f24b037720bc",
-      "size": 10337530,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "9e552a01efb263588716e7f8f995e26a9f09217bd41bb0557b2c7b3e700cdab1",
+      "size": 10368023,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "2336f5ada8703f1fa83341c49a3423160511d6faaa7d56cdb298e0ef63995578",
-      "size": 10288230,
-      "built": "2026-12-15",
-      "notes": "Dxbank Connected on the TunnelBank route: the patient can choose an ABHA address after a new ABHA is made, and an ABHA that is already on another patient is refused with a clear message. The other editions work as before."
+      "sha256": "14ef6d58e4778aff30e72f2eea4c81371e6c0f73f4a1069e7c1c9b7aeeafc907",
+      "size": 10302534,
+      "built": "2026-12-20",
+      "notes": "Dxbank Connected: TunnelBank can be connected with one code, the National Health Authority's consent text is shown before a new ABHA, the patient can choose between several ABHAs on one mobile number, and a corrected report is sent to TunnelBank again. The other editions work as before."
     }
   ]
 }
