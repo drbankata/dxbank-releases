@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "b99f735aa5c77e5b0532e0da51a471219fb2de949db2864c4b69603e92416b5e",
-      "size": 10453531,
+      "sha256": "c786ed595f67cf51e3b353c6523f014af5680b4b943fcc07f678dcdd8b6337cf",
+      "size": 10424598,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "fdabf78c050b9276f0ec71bcaedd1cf89e744505af9bf710021cfa6cd9e71bfc",
-      "size": 10391502,
+      "sha256": "63a80f601c651945be03f25fc2a8c0b0d683752829b7564abaf3731f96fa7250",
+      "size": 10397617,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "07ca2cae2357b46836b2eae49f5fd5a8599d66feb4e65b1897d084deedd8b715",
-      "size": 10425360,
+      "sha256": "34ae9c0f258f477ad4c60277be9f9475bcb44aafdc57b0b5cfae44eee8a65107",
+      "size": 10420296,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "11fb1461a81a4f913627303ee1dd5f68f58f145ab732dea59b329ab9d359d8d6",
-      "size": 10378828,
+      "sha256": "1d6093d56f856de9e38e042b5342a32a64cdb92328b6cdfb1e6de0c6920ba04a",
+      "size": 10393641,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "f5f1d424d5fcbc90eead6f10c17e9c91c683d4093c8c436ea4ae1a085119cf40",
-      "size": 10371990,
+      "sha256": "15708d2162a5db4292493efb0d4c58b8f3b87c89f954885fb9571084c76eafd4",
+      "size": 10359871,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "8ef7e0dfa2e6d9eb846ffd569c3825f969592b7018f28f64d23e2a285f81cb45",
-      "size": 10300430,
+      "sha256": "e642e64000e41a27b6b05b32ae0b046786c206f09685361caeac0b88adf942c7",
+      "size": 10301047,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
+      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
     }
   ]
 }
