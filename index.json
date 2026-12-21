@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "c786ed595f67cf51e3b353c6523f014af5680b4b943fcc07f678dcdd8b6337cf",
-      "size": 10424598,
+      "sha256": "dc4b39007196422598104b64296012cc190ffbde072cce8cd87c38e99d9d7076",
+      "size": 10434845,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "63a80f601c651945be03f25fc2a8c0b0d683752829b7564abaf3731f96fa7250",
-      "size": 10397617,
+      "sha256": "3dbba1b36229a63f15a96ce092314edcd9f3c63d08b7f3b7758192cb1d9028df",
+      "size": 10403069,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "34ae9c0f258f477ad4c60277be9f9475bcb44aafdc57b0b5cfae44eee8a65107",
-      "size": 10420296,
+      "sha256": "0d5fbdc49d3471f0865b2a8881104e9e743bded7b31d74358cfa298bcb6c0161",
+      "size": 10424623,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "1d6093d56f856de9e38e042b5342a32a64cdb92328b6cdfb1e6de0c6920ba04a",
-      "size": 10393641,
+      "sha256": "f0f38b6471408a9bec732c691270ba8db6950d580c5baf736600c0e4bc6d0057",
+      "size": 10395308,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "15708d2162a5db4292493efb0d4c58b8f3b87c89f954885fb9571084c76eafd4",
-      "size": 10359871,
+      "sha256": "c982f873f0151a0f3ff534a3327c0c5cb8f76d10138b7407ff0c1f0ebe6c5243",
+      "size": 10362810,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "e642e64000e41a27b6b05b32ae0b046786c206f09685361caeac0b88adf942c7",
-      "size": 10301047,
+      "sha256": "44760eae6b8dd75ad33ca8b60bef5800ae0ab60c238ae70bdfc3e05fb8fc1da1",
+      "size": 10312248,
       "built": "2026-12-21",
-      "notes": "Dxbank Connected with TunnelBank: a report whose visit was cancelled, or whose tests were removed, is taken back by itself; if the visit is brought back, the report goes out again. Until then the patient's ABHA is not told. Also covers reports whose answer was lost and patients joined later."
+      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
     }
   ]
 }
