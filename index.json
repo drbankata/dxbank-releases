@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "eee74267491645ab1ab6896be572aee8e497caa000966a53ce8e173908a70e20",
-      "size": 10410059,
+      "sha256": "b99f735aa5c77e5b0532e0da51a471219fb2de949db2864c4b69603e92416b5e",
+      "size": 10453531,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "1d7d4dfb564237329a8f01488c51a78d8007078bcdd357a2581c04b1b773e7a0",
-      "size": 10364131,
+      "sha256": "fdabf78c050b9276f0ec71bcaedd1cf89e744505af9bf710021cfa6cd9e71bfc",
+      "size": 10391502,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "9e5aecc907189ddbb84815a84b25ec3e5cc707d69bd0fd4fa3c0d17817ee99ea",
-      "size": 10412610,
+      "sha256": "07ca2cae2357b46836b2eae49f5fd5a8599d66feb4e65b1897d084deedd8b715",
+      "size": 10425360,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "492c9513b299e8c0027a1d230fac9ce769d8baa89e8c4fb1eae5d4de4ca765c9",
-      "size": 10381622,
+      "sha256": "11fb1461a81a4f913627303ee1dd5f68f58f145ab732dea59b329ab9d359d8d6",
+      "size": 10378828,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "ae1097c4b8733f770f4a4d99cbca9f71dbeb77d15ff1bebe08c799c909daada5",
-      "size": 10325703,
+      "sha256": "f5f1d424d5fcbc90eead6f10c17e9c91c683d4093c8c436ea4ae1a085119cf40",
+      "size": 10371990,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "d02c38779531405c5bca23ebd022237e882d8ab631374fae9b92c8dfdbfcef3c",
-      "size": 10308576,
+      "sha256": "8ef7e0dfa2e6d9eb846ffd569c3825f969592b7018f28f64d23e2a285f81cb45",
+      "size": 10300430,
       "built": "2026-12-21",
-      "notes": "Re-issue of 21 December 2026: TunnelBank is told of an ABHA linked after the report was sent (Dxbank Connected)."
+      "notes": "Dxbank Connected: some reports and results now stay in the laboratory and are not sent to TunnelBank; the patient page says so."
     }
   ]
 }
