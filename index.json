@@ -1,6 +1,6 @@
 {
   "product": "dxbank",
-  "published": "2026-12-21",
+  "published": "2026-12-24",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "dc4b39007196422598104b64296012cc190ffbde072cce8cd87c38e99d9d7076",
-      "size": 10434845,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "b6047c5a737d67e29e142dc06e7656075d3dd2067f6958baecd61d979492135e",
+      "size": 10451896,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "3dbba1b36229a63f15a96ce092314edcd9f3c63d08b7f3b7758192cb1d9028df",
-      "size": 10403069,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "59e1bbfdc68b3112746977da78749764e4fe13501f43222fd39a581a5d778d8a",
+      "size": 10389358,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "0d5fbdc49d3471f0865b2a8881104e9e743bded7b31d74358cfa298bcb6c0161",
-      "size": 10424623,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "421a52ea88bd761b8aa287c6b17cb10e147546876ecdd1e319a7b9954e2278de",
+      "size": 10426015,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "connected",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "f0f38b6471408a9bec732c691270ba8db6950d580c5baf736600c0e4bc6d0057",
-      "size": 10395308,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "79251111285deb20ac524074fe9bb1f63f7fc7fac7865f1065fb2545beb6c76e",
+      "size": 10399689,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "server",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "c982f873f0151a0f3ff534a3327c0c5cb8f76d10138b7407ff0c1f0ebe6c5243",
-      "size": 10362810,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "e4575313f80984248abccf35abc4a374455504fc70ee6af80d8d56137bbaf46d",
+      "size": 10348449,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "offline",
@@ -63,10 +63,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Dxbank-Windows-1.0.0.bankupdate",
-      "sha256": "44760eae6b8dd75ad33ca8b60bef5800ae0ab60c238ae70bdfc3e05fb8fc1da1",
-      "size": 10312248,
-      "built": "2026-12-21",
-      "notes": "A test removed from a visit after its approval now also leaves the report; restoring the test brings its approved result back. A test that another test or panel of the visit covers stays on the report. Dxbank Connected with TunnelBank: a report whose visit was cancelled is taken back by itself."
+      "sha256": "4bb136702e31906d445366c63802f23a3aac7b6fda02b61591b941833780962e",
+      "size": 10330422,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     }
   ]
 }
